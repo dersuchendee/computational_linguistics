@@ -2,5 +2,5 @@ pytreebank==0.2.6
 tqdm==4.33.0
 cython==0.29.3
 pandas==0.25.0
-nltk==3.4.5
+nltk==3.10.0
 
